@@ -1,0 +1,22 @@
+# Python dependencies for the figure notebooks (verified working: Python 3.11.15, macOS arm64).
+# Pinned to the versions used to produce the submitted figures; newer minor versions are
+# generally fine. Install into a fresh virtual/conda environment:
+#     pip install -r requirements.txt
+#
+# All four figures (PredictionPerformance, InformationOverlap, PigletAnalysis, ExamplePatient)
+# need only: numpy, pandas, scipy, matplotlib, matplotlib-venn, statsmodels, scikit-learn.
+# jpype1 + an external JIDT jar are ONLY required to RE-RUN the InformationOverlap *analysis*
+# cell from per-patient data (controlled access); they are NOT needed to regenerate any figure
+# from the processed CSVs shipped here.
+
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+matplotlib==3.10.9
+matplotlib-venn==1.1.2
+statsmodels==0.14.6
+scikit-learn==1.8.0
+tqdm==4.68.2
+
+# Optional — only to recompute information-overlap estimates from controlled-access per-patient data:
+# jpype1==1.7.1   # also requires infodynamics.jar (JIDT, https://github.com/jlizier/jidt)
